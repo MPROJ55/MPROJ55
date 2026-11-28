@@ -12,6 +12,8 @@ Experiment with AI models and apply them to real-world problems
 
 I enjoy learning by building, breaking things down, and improving them — whether it’s writing code, configuring systems, or diving into new frameworks and technologies.
 
+Check out my business https://stackvanta.io/
+
 
    <p align="left">
       
